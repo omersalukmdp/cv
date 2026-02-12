@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Özgeçmiş | Karikatüristik CV</title>
+  <meta name="description" content="Karikatüristik tarzda özgeçmiş web sitesi" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- İstersen fontu kaldırabilirsin (yerel fontlarla da çalışır). -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/Users/MDP/Desktop/web/sytles.css" />
+</head>
+
+<body>
+  <a class="skip" href="#main">İçeriğe atla</a>
+
+  <!-- Floating doodles -->
+  <div class="doodle doodle--star" aria-hidden="true"></div>
+  <div class="doodle doodle--cloud" aria-hidden="true"></div>
+  <div class="doodle doodle--bolt" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#top" aria-label="Ana sayfa">
+        <span class="brand__logo" aria-hidden="true">★</span>
+        <span class="brand__text">My Comic CV</span>
+      </a>
+
+      <nav class="nav" aria-label="Sayfa menüsü">
+        <button class="nav__burger" id="burger" aria-label="Menüyü aç/kapat" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav__list" id="navList">
+          <li><a href="#about">Hakkımda</a></li>
+          <li><a href="#skills">Yetenekler</a></li>
+          <li><a href="#projects">Projeler</a></li>
+          <li><a href="#experience">Deneyim</a></li>
+          <li><a href="#education">Eğitim</a></li>
+          <li><a href="#contact">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <div class="topbar__actions">
+        <button class="chip" id="themeBtn" type="button" aria-label="Tema değiştir">
+          <span class="chip__icon" aria-hidden="true">☀</span>
+          <span class="chip__text">Tema</span>
+        </button>
+
+        <a class="chip chip--primary" href="#contact">
+          <span class="chip__icon" aria-hidden="true">✉</span>
+          <span class="chip__text">Hire Me</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__left">
+          <div class="badge">
+            <span class="badge__dot" aria-hidden="true"></span>
+            <span id="statusText">Available for new roles</span>
+          </div>
+
+          <h1 class="hero__title">
+            Merhaba! Ben
+            <span class="hero__name" data-jiggle>İsmin Buraya</span>
+            <span class="hero__subtitle">IT Support • Network • DevOps</span>
+          </h1>
+
+          <p class="hero__desc">
+            Karikatüristik bir dünyada ciddi işler: sunucu, ağ, otomasyon, container, troubleshooting…
+            Bu siteyi sadece HTML/CSS/JS ile yaptım.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects">
+              <span aria-hidden="true">🚀</span> Projeleri Gör
+            </a>
+            <button class="btn btn--ghost" id="downloadBtn" type="button">
+              <span aria-hidden="true">📄</span> CV PDF (Demo)
+            </button>
+          </div>
+
+          <ul class="hero__stats" aria-label="Özet istatistik">
+            <li class="stat">
+              <span class="stat__num" data-count="3">0</span>
+              <span class="stat__label">Yıl hedef</span>
+            </li>
+            <li class="stat">
+              <span class="stat__num" data-count="20">0</span>
+              <span class="stat__label">Proje</span>
+            </li>
+            <li class="stat">
+              <span class="stat__num" data-count="99">0</span>
+              <span class="stat__label">% Merak</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__right">
+          <div class="card card--avatar">
+            <div class="avatar">
+              <!-- Basit SVG “karikatür kafa” -->
+              <svg viewBox="0 0 220 220" role="img" aria-label="Karikatür avatar">
+                <defs>
+                  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+                    <feDropShadow dx="0" dy="6" stdDeviation="4" flood-opacity="0.25"/>
+                  </filter>
+                </defs>
+                <g filter="url(#shadow)">
+                  <path d="M110 20c52 0 92 37 92 88 0 74-46 104-92 104S18 182 18 108c0-51 40-88 92-88Z"
+                        fill="var(--skin)" stroke="var(--ink)" stroke-width="6" />
+                  <path d="M46 94c12-20 34-36 64-36 30 0 58 12 78 32 0 0-8-44-78-44-64 0-64 48-64 48Z"
+                        fill="var(--hair)" stroke="var(--ink)" stroke-width="6" stroke-linejoin="round"/>
+                  <circle cx="78" cy="112" r="10" fill="var(--ink)"/>
+                  <circle cx="142" cy="112" r="10" fill="var(--ink)"/>
+                  <path d="M92 150c10 10 26 10 36 0" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/>
+                  <path d="M70 92c8-10 18-14 30-12" fill="none" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/>
+                  <path d="M150 92c-8-10-18-14-30-12" fill="none" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/>
+                  <circle cx="52" cy="132" r="12" fill="var(--blush)" opacity="0.7"/>
+                  <circle cx="168" cy="132" r="12" fill="var(--blush)" opacity="0.7"/>
+                </g>
+              </svg>
+            </div>
+
+            <div class="card__body">
+              <div class="idrow">
+                <span class="tag">⚙ Troubleshooter</span>
+                <span class="tag">🧠 Fast Learner</span>
+                <span class="tag">🛡 Security-minded</span>
+              </div>
+
+              <div class="idrow idrow--links">
+                <a class="plink" href="#" target="_blank" rel="noreferrer">GitHub</a>
+                <a class="plink" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a class="plink" href="#" target="_blank" rel="noreferrer">Portfolio</a>
+              </div>
+
+              <div class="mini-note" id="miniNote" aria-live="polite">
+                🗯 “Ping attım, cevap verdi… şimdi sırada root cause!”
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave" aria-hidden="true"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Hakkımda</h2>
+          <p class="muted">Burası kısa ama eğlenceli bir özet alanı.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 class="h3">Ben kimim?</h3>
+            <p>
+              IT Support / Network / DevOps taraflarında üretmeyi seviyorum.
+              Proxmox, Docker, VLAN, VPN, Windows Server ve web uygulamalarıyla iç içeyim.
+            </p>
+            <div class="callout">
+              <span aria-hidden="true">💡</span>
+              <div>
+                <strong>Hedef:</strong> Sistem + ağ tarafında sağlam temel, üzerine otomasyon ve güvenlik.
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="h3">Hızlı Bilgiler</h3>
+            <ul class="facts">
+              <li><span class="k">Konum</span><span class="v">İstanbul</span></li>
+              <li><span class="k">Rol</span><span class="v">IT Support / Ops</span></li>
+              <li><span class="k">İlgi</span><span class="v">Network, Virtualization, CI/CD</span></li>
+              <li><span class="k">Tarz</span><span class="v">Sahada çözüm + dokümantasyon</span></li>
+            </ul>
+
+            <div class="btnrow">
+              <button class="btn btn--ghost" id="confettiBtn" type="button">🎉 Mini Konfeti</button>
+              <button class="btn btn--ghost" id="easterBtn" type="button">🕵️ Easter Egg</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Yetenekler</h2>
+          <p class="muted">Çubuklar animasyonlu; sayfada görünce dolar.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3 class="h3">Ağ & Sistem</h3>
+            <div class="skill" data-skill="85">
+              <div class="skill__top"><span>VLAN / Routing</span><span class="skill__pct">85%</span></div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-skill="80">
+              <div class="skill__top"><span>Windows Server / AD</span><span class="skill__pct">80%</span></div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-skill="75">
+              <div class="skill__top"><span>VPN (WireGuard)</span><span class="skill__pct">75%</span></div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="h3">DevOps</h3>
+            <div class="skill" data-skill="78">
+              <div class="skill__top"><span>Docker / Compose</span><span class="skill__pct">78%</span></div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-skill="70">
+              <div class="skill__top"><span>Linux (Ubuntu)</span><span class="skill__pct">70%</span></div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-skill="60">
+              <div class="skill__top"><span>CI/CD (Jenkins)</span><span class="skill__pct">60%</span></div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="h3">Web / Yazılım</h3>
+            <div class="skill" data-skill="72">
+              <div class="skill__top"><span>HTML/CSS/JS</span><span class="skill__pct">72%</span></div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-skill="62">
+              <div class="skill__top"><span>Node.js / Express</span><span class="skill__pct">62%</span></div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+            <div class="skill" data-skill="55">
+              <div class="skill__top"><span>SQL (MSSQL/MySQL)</span><span class="skill__pct">55%</span></div>
+              <div class="skill__bar"><div class="skill__fill"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="comic-strip" aria-label="Karikatür şeridi">
+          <div class="panel">
+            <div class="speech">“Neden internet yok?”</div>
+            <div class="panel__art">🧩</div>
+          </div>
+          <div class="panel">
+            <div class="speech">“DHCP mi, statik mi?”</div>
+            <div class="panel__art">🧪</div>
+          </div>
+          <div class="panel">
+            <div class="speech">“Loglara bakıyorum…”</div>
+            <div class="panel__art">🔍</div>
+          </div>
+          <div class="panel">
+            <div class="speech">“Çözüldü. Dokümante edelim.”</div>
+            <div class="panel__art">📝</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <h2 class="h2">Projeler</h2>
+            <p class="muted">Filtrele, kartların üstüne gelince “zıplar”.</p>
+          </div>
+
+          <div class="filters" role="group" aria-label="Proje filtreleri">
+            <button class="pill is-active" data-filter="all" type="button">Hepsi</button>
+            <button class="pill" data-filter="devops" type="button">DevOps</button>
+            <button class="pill" data-filter="network" type="button">Network</button>
+            <button class="pill" data-filter="web" type="button">Web</button>
+          </div>
+        </div>
+
+        <div class="cards" id="projectCards">
+          <article class="pcard" data-type="devops">
+            <div class="pcard__top">
+              <span class="pcard__emoji">🐳</span>
+              <span class="pcard__type">DevOps</span>
+            </div>
+            <h3 class="pcard__title">Dockerize Internal Apps</h3>
+            <p class="pcard__desc">Compose ile servisleri ayağa kaldırma, env yönetimi, reverse proxy.</p>
+            <div class="pcard__meta">
+              <span class="chipmini">Docker</span>
+              <span class="chipmini">Nginx</span>
+              <span class="chipmini">Ubuntu</span>
+            </div>
+          </article>
+
+          <article class="pcard" data-type="network">
+            <div class="pcard__top">
+              <span class="pcard__emoji">📶</span>
+              <span class="pcard__type">Network</span>
+            </div>
+            <h3 class="pcard__title">Office Wi-Fi Optimization</h3>
+            <p class="pcard__desc">Kanal/güç planı, roaming iyileştirme, mesh vs wired uplink kararları.</p>
+            <div class="pcard__meta">
+              <span class="chipmini">Omada</span>
+              <span class="chipmini">VLAN</span>
+              <span class="chipmini">RF</span>
+            </div>
+          </article>
+
+          <article class="pcard" data-type="web">
+            <div class="pcard__top">
+              <span class="pcard__emoji">🧾</span>
+              <span class="pcard__type">Web</span>
+            </div>
+            <h3 class="pcard__title">Ticket System</h3>
+            <p class="pcard__desc">Basit helpdesk: kayıt, atama, durum yönetimi, raporlama.</p>
+            <div class="pcard__meta">
+              <span class="chipmini">Node</span>
+              <span class="chipmini">MySQL</span>
+              <span class="chipmini">Bootstrap</span>
+            </div>
+          </article>
+
+          <article class="pcard" data-type="devops">
+            <div class="pcard__top">
+              <span class="pcard__emoji">🧱</span>
+              <span class="pcard__type">DevOps</span>
+            </div>
+            <h3 class="pcard__title">Proxmox VM Ops</h3>
+            <p class="pcard__desc">Snapshot/backup stratejileri, kaynak planlama, sorun giderme.</p>
+            <div class="pcard__meta">
+              <span class="chipmini">Proxmox</span>
+              <span class="chipmini">Backup</span>
+              <span class="chipmini">LXC/VM</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Deneyim</h2>
+          <p class="muted">Timeline çizgi roman gibi.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="titem">
+            <div class="titem__pin" aria-hidden="true">📍</div>
+            <div class="titem__card card">
+              <div class="titem__top">
+                <h3 class="h3">IT Support / Ops</h3>
+                <span class="titem__date">2024 — Devam</span>
+              </div>
+              <ul class="bullets">
+                <li>Sunucu & ağ operasyonları, kullanıcı destek süreçleri.</li>
+                <li>Docker servis yönetimi, log analizi, incident çözümü.</li>
+                <li>Dokümantasyon ve otomasyon alışkanlığı.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="titem">
+            <div class="titem__pin" aria-hidden="true">📍</div>
+            <div class="titem__card card">
+              <div class="titem__top">
+                <h3 class="h3">IT Intern</h3>
+                <span class="titem__date">2023 — 2024</span>
+              </div>
+              <ul class="bullets">
+                <li>Windows Server, AD, temel network operasyonları.</li>
+                <li>Yazılım projelerine destek, sistemsel troubleshooting.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Eğitim</h2>
+          <p class="muted">Kısa ve net.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 class="h3">Bilgisayar Mühendisliği</h3>
+            <p class="muted">Üniversite adı • 2020 — 2024</p>
+            <div class="callout">
+              <span aria-hidden="true">🏁</span>
+              <div><strong>Odak:</strong> Ağ, sistem, yazılım geliştirme temelleri</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="h3">Sertifikalar / Kurslar</h3>
+            <ul class="bullets">
+              <li>Linux temelleri, Docker pratikleri</li>
+              <li>Network troubleshooting, VLAN / VPN</li>
+              <li>Web geliştirme: HTML/CSS/JS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">İletişim</h2>
+          <p class="muted">Form demo amaçlı. İstersen mailto yapabiliriz.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 class="h3">Hızlı İletişim</h3>
+
+            <div class="contactrow">
+              <span class="iconbubble" aria-hidden="true">📧</span>
+              <div class="contactrow__text">
+                <div class="muted">E-posta</div>
+                <div class="mono">
+                  <span id="emailText">mailin@ornek.com</span>
+                  <button class="copy" id="copyEmail" type="button">Kopyala</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="contactrow">
+              <span class="iconbubble" aria-hidden="true">📱</span>
+              <div class="contactrow__text">
+                <div class="muted">Telefon</div>
+                <div class="mono" id="phoneText">+90 5xx xxx xx xx</div>
+              </div>
+            </div>
+
+            <div class="contactrow">
+              <span class="iconbubble" aria-hidden="true">🌐</span>
+              <div class="contactrow__text">
+                <div class="muted">Linkler</div>
+                <div class="mono">
+                  <a href="#" class="plink">github.com/...</a> ·
+                  <a href="#" class="plink">linkedin.com/in/...</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="toast" id="toast" role="status" aria-live="polite"></div>
+          </div>
+
+          <div class="card">
+            <h3 class="h3">Mesaj Bırak</h3>
+            <form id="contactForm" class="form">
+              <label>
+                <span>Ad</span>
+                <input required name="name" placeholder="Ad Soyad" />
+              </label>
+              <label>
+                <span>E-posta</span>
+                <input required type="email" name="email" placeholder="ornek@mail.com" />
+              </label>
+              <label>
+                <span>Mesaj</span>
+                <textarea required name="message" rows="4" placeholder="Kısaca neye ihtiyacın var?"></textarea>
+              </label>
+              <button class="btn btn--primary" type="submit">
+                <span aria-hidden="true">🕊</span> Gönder (Demo)
+              </button>
+              <p class="muted small">Gönderme işlemi tarayıcıda demo toast gösterir (backend yok).</p>
+            </form>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div class="footer__inner">
+            <span>© <span id="year"></span> • Comic CV</span>
+            <span class="muted">Made with ☕ + 🛠</span>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <button class="toTop" id="toTop" aria-label="Yukarı çık">↑</button>
+
+  <script src="/Users/MDP/Desktop/web/script.js"></script>
+</body>
+</html>
